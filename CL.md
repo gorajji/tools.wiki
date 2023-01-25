@@ -37,7 +37,23 @@ Use logger that support async logging to avoid delay in logging and improve perf
 Always make sure to include trace Id in the logs to help trace a request through the system
 
 ## Unit Testing
+Use the built-in testing package: Go provides a built-in package called testing that includes a lot of useful functions and types for writing unit tests, such as the testing.T struct for handling test state and the testing.B struct for benchmark tests.
 
+Write tests for every function: It's important to write a test for every function in your code. This ensures that your code is thoroughly tested and that changes won't break existing functionality.
+
+Use table-driven tests: Table-driven tests allow you to test multiple inputs and expected outputs with a single test function. This helps to keep your test code concise and easy to read.
+
+Isolate your tests: Your tests should be isolated from each other and from any external dependencies. This makes it easy to run tests in any order and to understand the results of a test failure.
+
+Use test coverage: Go provides built-in support for test coverage, which allows you to see how much of your code is covered by tests. Use this feature to check that your tests are covering all the important parts of your code.
+
+Test for errors: Make sure to test for errors and edge cases that could cause your code to panic or return unexpected results.
+
+Test with different inputs: Test your functions with different inputs, including valid and invalid inputs, to ensure they work as expected and they don't have any bugs.
+
+Test concurrently: Test your code concurrently to make sure it works properly under heavy loads and also to catch race conditions.
+
+Refactor your test often: As your codebase evolves, your tests will need to change too. Make sure to refactor your tests when you make changes to your code so that they continue to be effective.
 
 
 ## Resilience/Scaling
