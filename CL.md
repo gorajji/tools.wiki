@@ -85,3 +85,22 @@ Use HTTP compression (e.g., gzip) to reduce bandwidth usage.
 Use proper caching headers to cache API responses.
 Log API requests and responses for debugging purposes.
 
+## Pull Request Checklist
+Rebase to the current parent branch before submitting your pull request.
+Commits should be as small as possible. Each commit should follow the checklist below:
+For code changes, add tests relevant to the fixed bug or new feature.
+Pass the compile and tests - includes spell checks, formatting, etc.
+Commit header (first line) should convey what changed.
+Commit body should include details such as why the changes are required and how the proposed changes.
+
+## Code Review
+Identify the right developers to review your code.
+Include relevant design and requirement documents with the review, and set up a meeting to provide sufficient background information if needed.
+If your PR is not getting reviewed, please follow up or request another reviewer.
+
+## Code Comments
+At a minimum every function must be commented with its intended purpose and any assumptions that it makes
+Function comments must always begin with the name of the function per [Effective Go](http://golang.org/doc/effective_go.html)
+Function comments should be complete sentences since they allow a wide variety of automated presentations such as [godoc.org](https://godoc.org/)
+The general rule of thumb is to look at it as if you were completely unfamiliar with the code and ask yourself, would this give me enough information to understand what this function does and how I'd probably want to use it?
+Exported functions should also include detailed information the caller of the function will likely need to know and/or understand:
