@@ -58,4 +58,18 @@ Refactor your test often: As your codebase evolves, your tests will need to chan
 
 ## Resilience/Scaling
 
+Implement circuit breaking to prevent cascading failures.
+Use graceful shutdown to ensure that resources are properly cleaned up during application termination.
+Use load balancing and failover to distribute incoming requests and provide high availability.
+Use retries with exponential backoff for failed requests.
+Use timeouts to prevent requests from taking too long.
+Use rate limiting to control the rate of incoming requests.
+Implement health checks to monitor the health of the application.
+Use a reverse proxy, such as NGINX, for SSL termination, load balancing, and routing.
+Store configuration information in environment variables.
+Use containerization, such as Docker, to provide environment consistency and make it easy to deploy the application.
+Use a monitoring solution, such as Prometheus and Grafana, to monitor the performance and health of the application.
+Implement proper error handling and logging to diagnose issues.
+Use a disaster recovery plan to ensure that data is safe and that the application can recover from failures.
+
 
