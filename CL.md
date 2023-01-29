@@ -72,4 +72,16 @@ Use a monitoring solution, such as Prometheus and Grafana, to monitor the perfor
 Implement proper error handling and logging to diagnose issues.
 Use a disaster recovery plan to ensure that data is safe and that the application can recover from failures.
 
+## HTTP Client
+Use a third-party HTTP client library, such as the standard library's "net/http" or "github.com/go-resty/resty", instead of writing your own HTTP client code.
+Use a connection pool to reuse existing connections and reduce overhead.
+Implement timeouts to prevent requests from taking too long.
+Implement retries with exponential backoff for failed requests.
+Use appropriate HTTP methods (GET, POST, PUT, DELETE, etc.) for each endpoint.
+Use HTTP status codes to understand the outcome of an API request.
+Implement error handling to handle unexpected responses or network errors.
+Use SSL/TLS for secure communication.
+Use HTTP compression (e.g., gzip) to reduce bandwidth usage.
+Use proper caching headers to cache API responses.
+Log API requests and responses for debugging purposes.
 
