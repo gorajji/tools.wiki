@@ -6,13 +6,13 @@ Benchmarks in Go are functions that begin with the word "Benchmark" and take a s
 
 example:
 
-``
+````
 func BenchmarkMyFunction(b *testing.B) {
     for i := 0; i < b.N; i++ {
         myFunction()
     }
 }
-``
+````
 
 In this example, BenchmarkMyFunction calls myFunction in a loop, using the b.N parameter to determine the number of iterations to run. The b.N parameter is automatically adjusted by the testing framework to provide reliable and accurate results. The code being benchmarked should be enclosed in the loop and not just called once so that the benchmark can accurately measure the time taken by the function.
 
