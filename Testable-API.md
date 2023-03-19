@@ -1,3 +1,24 @@
+Here are some attributes of a testable API server in Golang:
+
+Separation of concerns: The API server should be modular and organized in a way that separates the concerns of the different components. This allows for better testability of each component in isolation.
+
+Dependency injection: The API server should use dependency injection to reduce coupling between components and make it easier to test each component individually.
+
+Proper error handling: The API server should handle errors gracefully and return appropriate error codes and messages to clients. This helps with testing error scenarios and ensures that the server behaves correctly in error cases.
+
+Logging: The API server should have a logging system in place that allows for easy debugging and testing. Logs should be informative and contain enough context to diagnose issues.
+
+Testing framework: The API server should use a testing framework that allows for easy creation and execution of tests. In Golang, popular testing frameworks include Go's built-in testing package and third-party packages like Testify.
+
+Mocking: The API server should use mocking to simulate external dependencies during testing. This allows for testing of edge cases and reduces the complexity of tests.
+
+Documentation: The API server should have clear and comprehensive documentation that outlines the behavior of each endpoint and provides examples of expected input and output. This helps with testing by providing a clear understanding of how the server should behave in different scenarios.
+
+By ensuring that these attributes are present in your API server, you can write more testable, reliable, and maintainable code.
+
+
+
+
 Step 1: Plan your API
 
 Define the resources, endpoints, methods, and data formats that your API will support.
