@@ -1,6 +1,6 @@
 https://go.dev/play/p/GBYZo8p4ESn
 
-
+```Go
 package main
 
 import "fmt"
@@ -14,3 +14,4 @@ stdout:
 
 434324322343432320.000000
 Program exited.
+```
