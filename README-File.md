@@ -1,4 +1,4 @@
-# Go Application Dependencies
+```# Go Application Dependencies
 
 This Go application uses the following libraries:
 
@@ -46,3 +46,4 @@ This Go application uses the following libraries:
 ## Stretchr Testify
 - Repository: https://github.com/stretchr/testify
 - Description: Stretchr Testify is a testing toolkit for Go. It provides a set of
+```
